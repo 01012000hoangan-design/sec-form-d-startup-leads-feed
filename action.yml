@@ -1,0 +1,13 @@
+name: "sec-form-d-startup-leads-feed"
+description: "Screen any domain for llms.txt, GPTBot/ClaudeBot robots access, security.txt, JSON-LD & HSTS."
+inputs:
+  domain:
+    description: "Target domain to inspect"
+    required: true
+    default: "cloudflare.com"
+runs:
+  using: "composite"
+  steps:
+    - name: Run sec-form-d-startup-leads-feed CLI
+      shell: bash
+      run: python "${{ github.action_path }}/cli.py" "${{ inputs.domain }}"

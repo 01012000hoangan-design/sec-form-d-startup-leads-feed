@@ -2,7 +2,7 @@
 
 > Daily US SEC Form D operating startups feed (pooled funds excluded, 0% PII) + zero-dep AI/GEO (llms.txt, GPTBot, security.txt) readiness CLI & GitHub Action.
 
-**Last sample refresh:** `2026-12-31` • **Runtime:** `0%` AI deterministic • **Privacy:** `0%` personal PII (public registries only)
+**Last sample refresh:** `2027-01-01` • **Runtime:** `0%` AI deterministic • **Privacy:** `0%` personal PII (public registries only)
 
 ---
 

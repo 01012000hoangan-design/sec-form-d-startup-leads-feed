@@ -1,6 +1,6 @@
 # sec-form-d-startup-leads-feed
 
-> Daily US SEC Form D operating startups feed (pooled funds excluded, 0% PII) + zero-dep AI/GEO (llms.txt, GPTBot, security.txt) readiness CLI & GitHub Action.
+> AveraField · Capital — Daily US SEC Form D operating startups feed (pooled funds excluded, 0% PII) + zero-dep AI/GEO readiness CLI & GitHub Action.
 
 **Last sample refresh:** `2027-01-02` • **Runtime:** `0%` AI deterministic • **Privacy:** `0%` personal PII (public registries only)
 

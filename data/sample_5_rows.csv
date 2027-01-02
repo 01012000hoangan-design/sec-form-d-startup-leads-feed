@@ -1,0 +1,6 @@
+record_type,record_id,published_date,entity_or_buyer,region_or_state,sector,amount_usd_or_deadline,score_or_tier,source_url
+SEC_FORM_D,0002171972-26-000004,2026-12-29,"IH Myrtle Beach Hospitality, LLC",FL,Lodging and Conventions,,10,https://www.sec.gov/Archives/edgar/data/2171972/000217197226000004/primary_doc.xml
+SEC_FORM_D,0002168593-26-000002,2026-12-29,GL-Carroll's Creek LLC,OR,Commercial,5002951.0,71,https://www.sec.gov/Archives/edgar/data/2168593/000216859326000002/primary_doc.xml
+SEC_FORM_D,0002140060-26-000012,2026-12-29,"Winston NER, LLC",FL,Commercial,3373900.0,53,https://www.sec.gov/Archives/edgar/data/2140060/000214006026000012/primary_doc.xml
+SEC_FORM_D,0002138210-26-000002,2026-12-29,"CFO AI, Inc.",FL,Other Technology,280000.0,28,https://www.sec.gov/Archives/edgar/data/2138210/000213821026000002/primary_doc.xml
+SEC_FORM_D,0002106306-26-000001,2026-12-29,FIVE DISCOVERY Corp,VA,Other,285000.0,53,https://www.sec.gov/Archives/edgar/data/2106306/000210630626000001/primary_doc.xml
